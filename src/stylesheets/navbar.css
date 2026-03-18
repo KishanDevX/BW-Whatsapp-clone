@@ -1,0 +1,42 @@
+nav {
+  height: 10%;
+  border-top: 1px solid var(--txt-h3-color);
+}
+
+.nav-opt {
+  position: relative;
+}
+
+nav span {
+  position: absolute;
+  color: var(--txt-h1-color);
+  font-weight: var(--font-bold-md);
+  font-size: var(--txt-size-sm);
+  top: 2.9rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+nav ul {
+  display: flex;
+}
+
+nav ul li {
+  height: 100%;
+  width: 25%;
+}
+
+nav ul li a {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--txt-size-sm);
+}
+
+.icon {
+  height: var(--txt-size-lg);
+  margin-top: 0.8rem;
+  color: var(--txt-h1-color);
+}
